@@ -1,0 +1,1120 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>每週爆谷評價 · 2026-12-14 當週（Asia/Hong_Kong；資料錨點約 12/07–12/14；動畫用 anime-observer 資料更新 2026-12-13 18:30 JST＝17:30 HKT；漫畫用 Billboard JAPAN Hot Manga 2026/12/10 公開榜，集計 11/30–12/06；遊戲用 Quest Board 12/08–12/14 朝集計，12/09 頁 404 缺失，最新為 12/14 07:30 JST＝06:30 HKT；日劇主證 VOL.49＝11/30–12/06，另有ビデオリサーチ ドラマ視聴データ速報（12/11 更新）列 12/07 週；VOL.50＝12/07–12/13 未刊；美劇見 The TV Ratings Guide 2026-12-12 刊文，窗 12/06–12/12；電影《VIVANT》第二個週末 12/12–12/13 官方結算未刊）</title>
+<style>
+
+  :root {
+    --bg: #fff;
+    --ink: #000;
+    --muted: #555;
+    --line: #000;
+    --soft: #f2f2f2;
+    --max: 1240px;
+    --gutter: 16px;
+    --body: 15px;
+    --entry-gap: calc(var(--body) * 4);
+    /* Shared tracks: lead text cols == pair cards underneath */
+    --pair-cols: 1fr 1fr;
+    --pair-col-gap: var(--gutter);
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: "Helvetica Neue", Helvetica, Arial, "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+    line-height: 1.5;
+    font-size: var(--body);
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: var(--ink); text-underline-offset: 2px; }
+  a:hover { opacity: 0.6; }
+
+  .masthead {
+    max-width: var(--max);
+    margin: 0 auto;
+    padding: 36px 20px 0;
+  }
+  .wordmark {
+    margin: 0;
+    font-size: clamp(2rem, 5vw, 3.4rem);
+    font-weight: 700;
+    letter-spacing: -0.04em;
+    line-height: 1.05;
+  }
+  .period {
+    margin: 10px 0 18px;
+    font-size: 13px;
+    color: var(--muted);
+  }
+  hr.rule {
+    border: 0;
+    border-top: 1px solid var(--line);
+    margin: 0;
+  }
+  hr.section-rule {
+    border: 0;
+    border-top: 4px solid #000;
+    margin: var(--entry-gap) 0 8px;
+  }
+
+  nav.topline {
+    max-width: var(--max);
+    margin: 0 auto;
+    padding: 0 20px;
+  }
+  nav.topline .inner {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-wrap: wrap;
+    padding: 10px 0;
+    border-bottom: 1px solid var(--line);
+  }
+  nav.topline a {
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 500;
+  }
+
+  .wrap {
+    max-width: var(--max);
+    margin: 0 auto;
+    padding: 18px 20px 0;
+  }
+
+  .sec-label {
+    margin: 14px 0 10px;
+    font-size: 11px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--muted);
+    font-weight: 600;
+  }
+
+  .grid {
+    display: grid;
+    row-gap: calc(var(--entry-gap) / 2); /* aBlue: only this inter-card margin halved */
+    column-gap: var(--pair-col-gap);
+    align-items: start;
+  }
+
+  .grid-lead {
+    grid-template-columns: var(--pair-cols);
+    column-gap: var(--pair-col-gap);
+  }
+  .grid-lead .tile:first-child {
+    grid-column: 1 / -1;
+  }
+  .grid-lead .tile:first-child .tile-media {
+    aspect-ratio: 21 / 9;
+    width: 100%;
+  }
+
+  .grid-drama {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    row-gap: var(--entry-gap);
+    column-gap: var(--gutter);
+  }
+
+  .tile {
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    background: var(--soft); /* unified card: image + body as one */
+    margin: 0;
+    border-radius: 8px;
+    overflow: hidden;
+  }
+
+  .tile-media {
+    position: relative;
+    overflow: hidden;
+    background: var(--soft);
+    border-radius: 0;
+    aspect-ratio: 16 / 10;
+    width: 100%;
+  }
+  .tile-feature .tile-media { aspect-ratio: 16 / 10; }
+
+  .tile-media img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    border-radius: 0;
+    transform: scale(1);
+    transition: transform 0.45s ease;
+  }
+  .tile:hover .tile-media img { transform: scale(1.06); }
+  @media (hover: none) {
+    .tile:hover .tile-media img { transform: scale(1); }
+  }
+
+  .cat {
+    position: absolute;
+    left: 8px;
+    bottom: 8px;
+    background: #111;
+    color: #fff;
+    font-size: 10px;
+    letter-spacing: 0.04em;
+    padding: 4px 10px;
+    line-height: 1.2;
+    border: 1px solid #111;
+    border-radius: 999px;
+  }
+  .tone-dark .cat {
+    background: #fff;
+    color: #000;
+    border-color: #fff;
+  }
+
+  .tile-body {
+    margin-top: 0; /* flush under image — one visual unit */
+    padding: 14px 16px;
+    background: transparent; /* gray comes from .tile */
+    border-radius: 0;
+    display: flex;
+    flex-direction: column;
+    flex: 1 1 auto;
+  }
+  /* Keep drama/dark cards black — no gray restyle */
+  .tone-dark .tile-body {
+    margin-top: 0;
+    padding: 10px 12px 14px;
+    background: transparent;
+    border-radius: 0;
+  }
+
+  /* Lead: title top-left; figure B staggered copy (NOT balanced newspaper)
+     .tile-body-lead padding now comes from .tile-body gray box */
+  .lead-head {
+    margin-bottom: 10px;
+    max-width: 100%;
+  }
+  .lead-head .headline {
+    font-size: clamp(1.2rem, 1.8vw, 1.55rem);
+  }
+  .lead-copy-b {
+    display: grid;
+    grid-template-columns: var(--pair-cols); /* same tracks as .grid-lead pairs */
+    column-gap: var(--pair-col-gap);         /* same gutter as pair cards */
+    row-gap: 0;
+    align-items: start; /* figure B: both cols start high; left runs longer */
+    width: 100%;
+  }
+  .lead-col {
+    min-width: 0;
+  }
+  .lead-col-2 .sources {
+    margin-top: 10px;
+  }
+
+  .meta-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 0 0 4px;
+  }
+  .heat {
+    font-size: 10px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #fff;
+    background: #000;
+    padding: 2px 7px;
+    border-radius: 4px;
+  }
+  .heat-b { background: #444; }
+  .heat-c { background: #777; }
+
+  .delta {
+    font-size: 10px;
+    letter-spacing: 0.06em;
+    color: #fff;
+    background: #68b050;
+    padding: 2px 7px;
+    border-radius: 4px;
+    white-space: nowrap;
+  }
+  .delta-up,
+  .delta-keep,
+  .delta-new { background: #68b050; }
+  .delta-down { background: #2B6CB0; }
+  .tone-dark .delta-up,
+  .tone-dark .delta-keep,
+  .tone-dark .delta-new { background: #68b050; color: #fff; }
+  .tone-dark .delta-down { background: #2B6CB0; color: #fff; }
+
+  .headline {
+    margin: 0 0 2px;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    line-height: 1.2;
+    font-size: 1.05rem;
+  }
+
+  .orig {
+    margin: 0 0 6px;
+    color: var(--muted);
+    font-size: 0.76rem;
+  }
+  .why, .blurb {
+    margin: 0 0 8px;
+    white-space: pre-line;
+  }
+  .why { font-size: 0.82rem; }
+  .blurb {
+    font-size: 0.8rem;
+    color: #222;
+    line-height: 1.55;
+  }
+  .sources {
+    margin: 8px 0 0;
+    font-size: 0.68rem;
+    color: var(--muted);
+  }
+  .sources a { color: var(--muted); }
+
+  .tone-dark {
+    background: #111;
+    color: #fff;
+  }
+  .tone-dark .headline,
+  .tone-dark .why,
+  .tone-dark .blurb { color: #fff; }
+  .tone-dark .orig,
+  .tone-dark .sources,
+  .tone-dark .sources a { color: #bbb; }
+  .tone-dark .heat { background: #fff; color: #000; }
+  .tone-dark .heat-b { background: #ccc; }
+
+  .method {
+    margin-top: var(--entry-gap);
+    padding: 16px 18px 18px;
+    border: 1px solid #ddd;
+    background: #fafafa;
+  }
+  .method h2 { margin: 0 0 8px; font-size: 0.95rem; }
+  .method p, .method-p {
+    margin: 0 0 8px;
+    font-size: 0.82rem;
+    color: #333;
+    line-height: 1.55;
+    white-space: pre-line;
+  }
+  .method p:last-child, .method-p:last-child { margin-bottom: 0; }
+
+  .bottom-wrap {
+    margin-top: var(--entry-gap);
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+  .bottom-box {
+    border: 1px solid #111;
+    background: #fff;
+    padding: 14px 16px 16px;
+  }
+  .bottom-h {
+    margin: 0 0 10px;
+    font-size: 1.02rem;
+    letter-spacing: -0.01em;
+  }
+  .bottom-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px 16px;
+  }
+  .bottom-item {
+    padding: 8px 0;
+    border-top: 1px solid #eee;
+  }
+  .bottom-head {
+    display: flex;
+    align-items: baseline;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin-bottom: 4px;
+  }
+  .bottom-title {
+    font-weight: 700;
+    font-size: 0.9rem;
+    line-height: 1.3;
+  }
+  .bottom-intro {
+    margin: 0 0 6px;
+    font-size: 0.78rem;
+    color: #333;
+    line-height: 1.5;
+    white-space: pre-line;
+  }
+  .bottom-intro:last-child { margin-bottom: 0; }
+
+  footer.site {
+    max-width: var(--max);
+    margin: 28px auto 0;
+    padding: 14px 20px 48px;
+    border-top: 1px solid #ddd;
+    color: var(--muted);
+    font-size: 0.76rem;
+  }
+
+  @media (max-width: 900px) {
+    .grid-drama { grid-template-columns: 1fr 1fr; }
+    .bottom-list { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 700px) {
+    .lead-copy-b { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 600px) {
+    .masthead, nav.topline, .wrap, footer.site { padding-left: 14px; padding-right: 14px; }
+    .grid-lead, .grid-drama {
+      grid-template-columns: 1fr;
+    }
+    .grid-lead .tile:first-child { grid-column: auto; }
+    .grid-lead .tile:first-child .tile-media { aspect-ratio: 16 / 9; }
+    .wordmark { font-size: 1.85rem; }
+  }
+
+</style>
+</head>
+<body>
+  <header class="masthead">
+    <h1 class="wordmark">每週爆谷評價</h1>
+    <p class="period">2026-12-14 當週（Asia/Hong_Kong；資料錨點約 12/07–12/14；動畫用 anime-observer 資料更新 2026-12-13 18:30 JST＝17:30 HKT；漫畫用 Billboard JAPAN Hot Manga 2026/12/10 公開榜，集計 11/30–12/06；遊戲用 Quest Board 12/08–12/14 朝集計，12/09 頁 404 缺失，最新為 12/14 07:30 JST＝06:30 HKT；日劇主證 VOL.49＝11/30–12/06，另有ビデオリサーチ ドラマ視聴データ速報（12/11 更新）列 12/07 週；VOL.50＝12/07–12/13 未刊；美劇見 The TV Ratings Guide 2026-12-12 刊文，窗 12/06–12/12；電影《VIVANT》第二個週末 12/12–12/13 官方結算未刊）</p>
+  </header>
+
+  <nav class="topline" aria-label="章節">
+    <div class="inner">
+      <a href="#feat-anime">Anime</a>
+      <a href="#feat-manga">Manga</a>
+      <a href="#feat-games">Games</a>
+      <a href="#feat-dorama">日劇</a>
+      <a href="#feat-us">美劇</a>
+      <a href="#bottom">延伸清單</a>
+    </div>
+  </nav>
+
+  <main class="wrap">
+    <p class="sec-label" id="feat-anime">Featured · Anime</p>
+    <div class="grid grid-lead grid-anime">
+      
+<article class="tile tile-lg tile-lead" id="feat-anime-1">
+  <div class="tile-media">
+    <img src="assets/img-01.jpg" alt="藥師少女的獨語／藥屋的孤獨 第3季" loading="lazy" referrerpolicy="no-referrer">
+    <span class="cat">Anime</span>
+  </div>
+
+  <div class="tile-body tile-body-lead">
+    <div class="lead-head">
+      <div class="meta-row">
+        <span class="heat heat-a">熱度 A</span>
+      </div>
+      <h3 class="headline">藥師少女的獨語／藥屋的孤獨 第3季</h3>
+      <p class="orig">薬屋のひとりごと 第3期 ／ The Apothecary Diaries Season 3</p>
+    </div>
+    <div class="lead-copy lead-copy-b">
+      <div class="lead-col lead-col-1">
+        <p class="why">anime-observer 資料更新 2026-12-13 18:30 JST＝17:30 HKT，今期覇権仍第 1（/all data-pf_score 1.63531，上期 1.6289；頁面寫 1.635／1.64），12/13（日）當日觀看仍第 1（對 12/6 同曜日持平，有放送標籤）。自行統計 rankings.json：12/07–12/13 七日各平台入前十 40 次、第 1 名 14 次，遙遙領先第二位 21 次。台灣動畫瘋今次 curl 仍 Cloudflare 403，未能核對。Anime Corner Week 10（12/11 刊登）仍第 5（3.29%），只作國際輔助。多週覇権同當日雙第一，熱度維持 A。</p><p class="blurb">觀測室喺十二月十三日傍晚更新之後，今期覇権同星期日當日觀看都繼續排第一，分數由上期一點六二九再微升到一點六三五，當日榜仲標咗有放送。自己將七日、七個配信平台嘅每日榜加埋嚟數，佢入前十有四十次，第二位得二十一次，差距仍然好大，即係話本季日本配信龍頭嘅位置今個禮拜都未有人真正威脅到。</p><p class="blurb">台灣動畫瘋報表今次再被挑戰頁擋住，周增數字唔好估，亦唔好攞舊快照當新榜；國際票選第十週佢仍然排第五，只可以當輔助，唔代表日本側有變。</p><p class="blurb">想喺秋番入面揀一套最穩陣、最易開口傾嘅，仍然係佢。宮廷推理同人物關係密，但每集都有相對完整嘅事件可以傾，唔使先做長功課先入場。由最新一集接進度就得，唔使特登從頭補都可以傾到而家最熱嗰截。</p>
+      </div>
+      <div class="lead-col lead-col-2">
+        <p class="blurb">如果只得一個週末位，優先留俾佢最冇輸。本週主欄繼續把第一席留給呢套，理由好單純：日本側雙第一仲未被人拆走。</p><p class="sources"><a href="https://anime-observer.com/" target="_blank" rel="noopener noreferrer">來源 1</a> · <a href="https://anime-observer.com/all" target="_blank" rel="noopener noreferrer">來源 2</a> · <a href="https://animecorner.me/fall-2026-anime-rankings-week-10/" target="_blank" rel="noopener noreferrer">來源 3</a> · <a href="https://kusuriyanohitorigoto.jp/season3/" target="_blank" rel="noopener noreferrer">來源 4</a></p>
+      </div>
+    </div>
+  </div>
+</article>
+<article class="tile tile-sm" id="feat-anime-2">
+  <div class="tile-media">
+    <img src="assets/img-02.jpg" alt="凶亂令嬢倪亞·利斯頓／亂世千金倪亞·利斯頓" loading="lazy" referrerpolicy="no-referrer">
+    <span class="cat">Anime</span>
+  </div>
+
+  <div class="tile-body">
+    <div class="meta-row">
+      <span class="heat heat-b">熱度 B</span>
+    </div>
+    <h3 class="headline">凶亂令嬢倪亞·利斯頓／亂世千金倪亞·利斯頓</h3>
+    <p class="orig">凶乱令嬢ニア・リストン 病弱令嬢に転生した神殺しの武人の華麗なる無双録 ／ Nia Liston: The Merciless Maiden</p>
+<p class="why">anime-observer 今期覇権連續第三週第 2（1.05941→1.08035），同第 3 的生徒会差距約 0.045。12/13 當日觀看由上期第 5 升至第 4（↑1，無放送標籤）。rankings.json 統計 12/07–12/13 各平台入前十 21 次，居第 2。Anime Corner Week 10 第 26（1.18%），只作輔助。未升 A：同覇権第 1（1.63531）仍有明顯距離，亦無跨源榜首級證據。</p>
+<p class="blurb">今期覇権連續第三個禮拜排第二，分數由一點零五九再升到一點零八零，同第三位學生會之間仲保持住大約零點零四五嘅距離，第二位嘅位置比上期更穩。星期日當日觀看亦由上期第五升到第四，而且嗰日冇放送標籤，即係唔係靠新一集帶動，而係平日累積落嚟嘅觀看。</p>
+<p class="blurb">自己統計七日各平台每日榜，佢入前十二十一次，同樣排第二，同覇権名次一致。國際票選第十週排第二十六，只作輔助，唔影響日側排序。</p>
+<p class="blurb">呢套最易傾嘅位，係病弱令嬢身體入面住咗個神殺し武人嘅反差，出手場面乾脆，角色之間嘅化學反應亦容易講。未追嘅人由最新一集接進度就得，唔使一次過補晒前面，睇完一兩集已經知道自己鍾唔鍾意呢種節奏。</p>
+<p class="blurb">未升 A，因為同第一位藥屋之間仍然有明顯距離，亦未有跨來源嘅榜首證據。本週主欄繼續把第二席留給佢，當作穩定嘅第二選擇。換句話說，佢今個禮拜嘅優勢唔係突然升溫，而係穩定性本身就係話題。</p>
+<p class="sources"><a href="https://anime-observer.com/" target="_blank" rel="noopener noreferrer">來源 1</a> · <a href="https://anime-observer.com/all" target="_blank" rel="noopener noreferrer">來源 2</a> · <a href="https://animecorner.me/fall-2026-anime-rankings-week-10/" target="_blank" rel="noopener noreferrer">來源 3</a> · <a href="https://kyoranreijo-pr.com/" target="_blank" rel="noopener noreferrer">來源 4</a></p>
+  </div>
+</article>
+<article class="tile tile-sm" id="feat-anime-3">
+  <div class="tile-media">
+    <img src="assets/img-03.jpg" alt="學生會也有洞！" loading="lazy" referrerpolicy="no-referrer">
+    <span class="cat">Anime</span>
+  </div>
+
+  <div class="tile-body">
+    <div class="meta-row">
+      <span class="heat heat-b">熱度 B</span>
+    </div>
+    <h3 class="headline">學生會也有洞！</h3>
+    <p class="orig">生徒会にも穴はある！ ／ Even the Student Council Has Its Holes!</p>
+<p class="why">anime-observer 今期覇権仍第 3，/all 分數由 1.02168 回升至 1.03492。12/13 當日觀看由上期 12/6 第 10 升至第 8（↑2，有放送標籤）。rankings.json 統計 12/07–12/13 各平台入前十 12 次，前一週只得 6 次，明顯回升。Anime Corner Week 10 重返第 3（9.05%），國際社群熱度回升。熱度維持 B：覇権仍第 3，未回到榜首級。</p>
+<p class="blurb">今期覇権仍然排第三，分數由上期一點零二二回升到一點零三五，止住咗上期嘅回落。星期日當日觀看由上期第十升到第八，而且有放送標籤，即係新一集播出之後有帶動。自己統計七日各平台每日榜，佢入前十十二次，前一個禮拜只得六次，回升幅度係前段作品入面比較明顯嘅一個。</p>
+<p class="blurb">國際票選第十週佢重返第三，得票百分之九點零五，同頭兩位只差唔夠一個百分點，同再上期嗰次國際週冠相比，社群熱度明顯返嚟。不過本欄排序以日本配信為準，國際票選只作輔助。</p>
+<p class="blurb">呢套係學生會題材嘅日常喜劇，笑位密、節奏輕，適合一集一集慢慢睇，唔使記複雜設定。想搵一套唔燒腦、可以同朋友輕鬆傾嘅作品，佢係好穩陣嘅選擇。由最新一集接入都唔會太迷失。</p>
+<p class="blurb">熱度維持 B：回升係真，但覇権仍排第三，同頭兩位仲有距離，未夠升 A。如果你上期因為佢熱度回落而放低咗，今個禮拜可以考慮再追返一兩集，睇下新一集嘅笑位啱唔啱自己口味。</p>
+<p class="sources"><a href="https://anime-observer.com/" target="_blank" rel="noopener noreferrer">來源 1</a> · <a href="https://anime-observer.com/all" target="_blank" rel="noopener noreferrer">來源 2</a> · <a href="https://animecorner.me/fall-2026-anime-rankings-week-10/" target="_blank" rel="noopener noreferrer">來源 3</a> · <a href="https://nama-anaru.com/" target="_blank" rel="noopener noreferrer">來源 4</a></p>
+  </div>
+</article>
+<article class="tile tile-sm" id="feat-anime-4">
+  <div class="tile-media">
+    <img src="assets/img-04.jpg" alt="被放逐的轉生重騎士以遊戲知識無雙（官方中文譯名今次未核）" loading="lazy" referrerpolicy="no-referrer">
+    <span class="cat">Anime</span>
+  </div>
+
+  <div class="tile-body">
+    <div class="meta-row">
+      <span class="heat heat-b">熱度 B</span>
+    </div>
+    <h3 class="headline">被放逐的轉生重騎士以遊戲知識無雙（官方中文譯名今次未核）</h3>
+    <p class="orig">追放された転生重騎士はゲーム知識で無双する ／ The Exiled Heavy Knight Knows How to Game the System</p>
+<p class="why">新入主欄。anime-observer 今期覇権仍第 4（0.97629→0.98634）；12/13 當日觀看由上期 12/6 第 26 急升至第 9（↑17，有放送標籤），觀測室「動いた作品」列為急上昇第一。首頁「何があった?」指 12/11 放送第 24 話之後順位上升。rankings.json 統計 12/07–12/13 各平台入前十 16 次、第 1 名 3 次。Anime Corner Week 10 第 31（1.06%），唔當主證。未升 A：無跨源榜首。第五席位置由上期チー付与（今期覇権第 5）以外，今次以覇権第 4 加當日急升揀入。</p>
+<p class="blurb">今期覇権仍然排第四，分數由零點九七六微升到零點九八六，本身已經係前段穩定嘅作品。今個禮拜最搶眼嘅係當日榜：星期日當日觀看由上個星期日第二十六急升到第九，升咗十七位，觀測室「動いた作品」將佢列為急上昇第一，而且有放送標籤。首頁「何があった?」亦提到十二月十一日播出嘅第二十四話之後，排名有上升。</p>
+<p class="blurb">自己統計七日各平台每日榜，佢入前十十六次，其中三次排第一，同覇権第四嘅位置吻合。國際票選第十週排第三十一，只作輔助。</p>
+<p class="blurb">故事講被放逐嘅重騎士靠遊戲知識扭轉局面，屬典型嘅無雙系異世界作品，戰鬥場面直接，睇得輕鬆，亦容易同其他同類作品比較。未追嘅人可以由最新一集開始，唔使擔心跟唔上太多前情。</p>
+<p class="blurb">未升 A：覇権仍喺第四，同頭兩位有距離，亦無跨來源榜首。官方中文譯名今次未核。本週主欄第四席換入佢，係因為覇権位置加上當日急升兩樣都有證據。如果你鍾意睇主角由谷底翻身、一路輾壓對手嘅故事，呢套今個禮拜值得排入觀看清單。</p>
+<p class="sources"><a href="https://anime-observer.com/" target="_blank" rel="noopener noreferrer">來源 1</a> · <a href="https://anime-observer.com/all" target="_blank" rel="noopener noreferrer">來源 2</a> · <a href="https://animecorner.me/fall-2026-anime-rankings-week-10/" target="_blank" rel="noopener noreferrer">來源 3</a> · <a href="https://sh-anime.shochiku.co.jp/jukishi-anime/" target="_blank" rel="noopener noreferrer">來源 4</a></p>
+  </div>
+</article>
+<article class="tile tile-sm" id="feat-anime-5">
+  <div class="tile-media">
+    <img src="assets/img-05.jpg" alt="轉生了的大聖女，隱瞞自己是聖女（官方中文譯名今次未核）" loading="lazy" referrerpolicy="no-referrer">
+    <span class="cat">Anime</span>
+  </div>
+
+  <div class="tile-body">
+    <div class="meta-row">
+      <span class="heat heat-b">熱度 B</span>
+    </div>
+    <h3 class="headline">轉生了的大聖女，隱瞞自己是聖女（官方中文譯名今次未核）</h3>
+    <p class="orig">転生した大聖女は、聖女であることをひた隠す ／ A Tale of the Secret Saint</p>
+<p class="why">anime-observer 12/13 當日觀看連續第 2（有放送標籤；對 12/6 持平），係本週日側當日榜第二；今期覇権由第 6 降至第 7（0.87459→0.87762），被世界最強の魔女（第 6，0.89227）超前。rankings.json 統計 12/07–12/13 各平台入前十 16 次。Anime Corner Week 10 第 35（0.96%），唔當主證。未升 A：覇権未入前 5。</p>
+<p class="blurb">星期日當日觀看連續第二，而且有放送標籤，係本週日本當日榜上面最搶眼嘅中前段作品之一，只排喺藥屋之後。不過今期覇権就由上期第六跌到第七，分數只係由零點八七五微升到零點八七八，被《世界最強の魔女、始めました》超前一位。即係話佢每逢播出日都好多人睇，但累積排名未有跟上。</p>
+<p class="blurb">自己統計七日各平台每日榜，佢入前十十六次，同重騎士、鑑定スキル第三期並列前段。國際票選第十週排第三十五，唔當主證。台灣動畫瘋今次仍然打唔開，冇台灣側數據可以參考。</p>
+<p class="blurb">故事講轉生後擁有強大力量嘅大聖女，偏偏要隱瞞自己嘅身份，反差同隱藏實力嘅橋段係呢類作品最易傾嘅位。節奏唔算急，適合想睇輕奇幻冒險嘅人。由最新一集接入，先睇角色之間點樣互動就得。</p>
+<p class="blurb">未升 A：覇権未入前五，亦無跨來源榜首。本週主欄第五席繼續留俾佢，主要靠當日榜連續第二撐住。如果你鍾意隱藏實力、身份反差嘅奇幻故事，佢播出日嘅人氣值得留意。</p>
+<p class="sources"><a href="https://anime-observer.com/" target="_blank" rel="noopener noreferrer">來源 1</a> · <a href="https://anime-observer.com/all" target="_blank" rel="noopener noreferrer">來源 2</a> · <a href="https://animecorner.me/fall-2026-anime-rankings-week-10/" target="_blank" rel="noopener noreferrer">來源 3</a> · <a href="https://daiseijo-anime.com/" target="_blank" rel="noopener noreferrer">來源 4</a></p>
+  </div>
+</article>
+    </div>
+    <hr class="section-rule">
+    <p class="sec-label" id="feat-manga">Featured · Manga</p>
+    <div class="grid grid-lead grid-manga">
+      
+<article class="tile tile-lg tile-lead" id="feat-manga-1">
+  <div class="tile-media">
+    <img src="assets/img-06.jpg" alt="ONE PIECE 第116卷" loading="lazy" referrerpolicy="no-referrer">
+    <span class="cat">Manga</span>
+  </div>
+
+  <div class="tile-body tile-body-lead">
+    <div class="lead-head">
+      <div class="meta-row">
+        <span class="heat heat-a">熱度 A</span>
+      </div>
+      <h3 class="headline">ONE PIECE 第116卷</h3>
+      <p class="orig">ONE PIECE 116 ／ One Piece Vol. 116</p>
+    </div>
+    <div class="lead-copy lead-copy-b">
+      <div class="lead-col lead-col-1">
+        <p class="why">Billboard JAPAN Hot Manga 2026/12/10 公開（集計 11/30–12/06）第 1，初登場（チャートイン 1）。新聞稿：12 月 4 日發售新刊，店舗、EC、SNS 三指標皆 1 位；同日公開嘅 JAPAN Book Hot 100 同 Reiwa Books 亦第 1。Billboard 書籍詳細頁 ISBN 9784088852348。繁中官方譯名今次未核，中文題保留日文原題。</p><p class="blurb">Billboard JAPAN Hot Manga 十二月十日公開嘅榜，ONE PIECE 第一百一十六卷以初登場姿態直接登上第一。新聞稿寫明佢十二月四日發售，店舗、EC、SNS 三個指標全部第一，同日公開嘅 JAPAN Book Hot 100 同 Reiwa Books 亦係第一，係今期分指標最齊、最頂嘅一組，亦令上期兩連霸嘅《キングダム》退到第五。</p><p class="blurb">長壽作品出新卷本來就容易上榜，但一次過拎晒三個指標第一，加上跨書籍總榜都登頂，已經唔只係一般新刊熱度，而係今個禮拜日本漫畫市場最集中嘅焦點。</p><p class="blurb">想跟開故事嘅人，呢卷係最新進度；未入坑嘅就唔好由呢卷開始，前面篇幅長，最好先決定自己想唔想追一條長線故事。傾開話題嘅時候，記得唔好劇透新卷內容，等未睇嘅朋友自己慢慢睇。</p>
+      </div>
+      <div class="lead-col lead-col-2">
+        <p class="blurb">繁中官方譯名今次未核，所以中文題保留日文原題。熱度寫 A，理由係總榜第一加上三指標同跨書籍榜都第一，證據夠齊。</p><p class="sources"><a href="https://www.billboard-japan.com/charts/detail?a=manga" target="_blank" rel="noopener noreferrer">來源 1</a> · <a href="https://www.billboard-japan.com/d_news/detail/168285/" target="_blank" rel="noopener noreferrer">來源 2</a> · <a href="https://www.billboard-japan.com/books/detail/3678" target="_blank" rel="noopener noreferrer">來源 3</a></p>
+      </div>
+    </div>
+  </div>
+</article>
+<article class="tile tile-sm" id="feat-manga-2">
+  <div class="tile-media">
+    <img src="assets/img-07.jpg" alt="青之箱／藍箱 第28卷（完結卷）" loading="lazy" referrerpolicy="no-referrer">
+    <span class="cat">Manga</span>
+  </div>
+
+  <div class="tile-body">
+    <div class="meta-row">
+      <span class="heat heat-b">熱度 B</span>
+    </div>
+    <h3 class="headline">青之箱／藍箱 第28卷（完結卷）</h3>
+    <p class="orig">アオのハコ 28 ／ Blue Box Vol. 28</p>
+<p class="why">Hot Manga 第 2，初登場（チャートイン 1）。新聞稿：電子書籍 3 位、店舗 4 位、SNS 6 位。Billboard 書籍詳細頁 ISBN 9784088853765，簡介寫「青春部活ラブストーリー、堂々完結」。未登頂，寫 B。</p>
+<p class="blurb">《アオのハコ》第二十八卷今期初登場就排第二，新聞稿列出電子書籍第三、店舗第四、SNS 第六，三個指標都入到前六，係新刊入面表現好平均嘅一本。Billboard 書籍詳細頁簡介寫明呢卷係「堂々完結」，即係系列完結卷，完結本身就容易帶動讀者回頭買齊或者補完最後一卷。</p>
+<p class="blurb">動畫第二季今季亦有播，Anime Corner 國際票選第十週動畫排第四，雖然唔係漫畫榜證據，但可以理解為作品整體曝光仍然高。</p>
+<p class="blurb">呢套係青春社團戀愛故事，節奏溫和，人物感情線細膩，適合鍾意慢慢睇角色成長嘅人。完結卷最啱已經跟開嘅讀者；未入坑嘅可以先由第一卷試，唔好直接由結局開始。傾偈時亦唔好講結局。</p>
+<p class="blurb">繁中譯名常見「青之箱」或「藍箱」，官方用邊個今次未核。熱度寫 B：總榜第二已經好高，但冇登頂，亦冇單一指標第一，未夠 A。如果你本身有追開，今卷就係完結卷，可以留一段完整時間慢慢睇，唔好被人劇透。</p>
+<p class="sources"><a href="https://www.billboard-japan.com/charts/detail?a=manga" target="_blank" rel="noopener noreferrer">來源 1</a> · <a href="https://www.billboard-japan.com/d_news/detail/168285/" target="_blank" rel="noopener noreferrer">來源 2</a> · <a href="https://www.billboard-japan.com/books/detail/3679" target="_blank" rel="noopener noreferrer">來源 3</a> · <a href="https://animecorner.me/fall-2026-anime-rankings-week-10/" target="_blank" rel="noopener noreferrer">來源 4</a></p>
+  </div>
+</article>
+<article class="tile tile-sm" id="feat-manga-3">
+  <div class="tile-media">
+    <img src="assets/img-08.jpg" alt="魔男的伊奇 第11卷（官方中文譯名今次未核）" loading="lazy" referrerpolicy="no-referrer">
+    <span class="cat">Manga</span>
+  </div>
+
+  <div class="tile-body">
+    <div class="meta-row">
+      <span class="heat heat-b">熱度 B</span>
+    </div>
+    <h3 class="headline">魔男的伊奇 第11卷（官方中文譯名今次未核）</h3>
+    <p class="orig">魔男のイチ 11 ／ Madan no Ichi Vol. 11</p>
+<p class="why">Hot Manga 第 3，初登場（チャートイン 1）。新聞稿：電子書籍、SNS 2 位、店舗 7 位。Billboard 書籍詳細頁 ISBN 9784088853147。未登頂，寫 B。</p>
+<p class="blurb">《魔男のイチ》第十一卷今期初登場排第三，新聞稿寫電子書籍同 SNS 都係第二，店舗就第七。電子同 SNS 兩個指標都好貼近榜首，即係網上購買同社交討論都幾旺，實體店銷量就相對冇咁突出。</p>
+<p class="blurb">呢套係週刊少年ジャンプ嘅奇幻作品，由《約束のネバーランド》作畫嘅宇佐崎しろ負責畫，加上原作西修，打鬥同魔法設定係主要賣點。新卷初登場就入頭三，代表連載本身仍然有穩定讀者支持。</p>
+<p class="blurb">想試嘅人可以由第一卷開始，世界觀同魔法規則需要少少時間適應，但畫功係好多人入坑嘅原因。跟開嘅讀者就直接買新卷，傾劇情時記得唔好劇透最新一卷嘅戰鬥結果。</p>
+<p class="blurb">官方中文譯名今次未核，中文題只作暫譯。熱度寫 B：頭三已經算強，但冇登頂，店舗指標亦唔算高，未夠 A。如果你鍾意奇幻戰鬥漫畫，新卷話題期可以搵第一卷試下，睇吓畫風同節奏啱唔啱自己。</p>
+<p class="blurb">另外，如果只係想知道今期日本漫畫榜有咩新面孔，記住佢係頭三名入面其中一本初登場新刊就夠。</p>
+<p class="sources"><a href="https://www.billboard-japan.com/charts/detail?a=manga" target="_blank" rel="noopener noreferrer">來源 1</a> · <a href="https://www.billboard-japan.com/d_news/detail/168285/" target="_blank" rel="noopener noreferrer">來源 2</a> · <a href="https://www.billboard-japan.com/books/detail/3680" target="_blank" rel="noopener noreferrer">來源 3</a></p>
+  </div>
+</article>
+<article class="tile tile-sm" id="feat-manga-4">
+  <div class="tile-media">
+    <img src="assets/img-09.jpg" alt="死後重來的魔法學校生活，與前戀人從序章開始（※但好感度為零）第8卷 漫畫版（官方中文譯名今次未核）" loading="lazy" referrerpolicy="no-referrer">
+    <span class="cat">Manga</span>
+  </div>
+
+  <div class="tile-body">
+    <div class="meta-row">
+      <span class="heat heat-b">熱度 B</span>
+    </div>
+    <h3 class="headline">死後重來的魔法學校生活，與前戀人從序章開始（※但好感度為零）第8卷 漫畫版（官方中文譯名今次未核）</h3>
+    <p class="orig">死に戻りの魔法学校生活を、元恋人とプロローグから (※ただし好感度はゼロ) 8 (コミック版) ／ Shinimodori no Mahou Gakkou Seikatsu wo, Moto Koibito to Prologue kara Vol. 8 (comic)</p>
+<p class="why">Hot Manga 第 4，初登場（チャートイン 1）。新聞稿：電子書籍 1 位、SNS 3 位。Billboard 書籍詳細頁 ISBN 9784046606235（KADOKAWA FLO&#x27;S COMIC）。電子第一但總榜第四，寫 B。</p>
+<p class="blurb">呢套漫畫版第八卷今期初登場排第四，新聞稿寫電子書籍第一、SNS 第三。電子指標竟然壓過同期所有作品，包括總榜第一嘅 ONE PIECE，即係話佢喺電子書店嘅購買力非常突出，只係總榜被其他指標拉低。</p>
+<p class="blurb">作品本身係輕小說改編漫畫，題材係「死に戻り」，即係死後回到過去重新開始人生，加上同前戀人嘅關係由零好感度重新嚟過，屬近年好受歡迎嘅女性向奇幻戀愛類型。電子銷量強，亦反映呢類作品讀者多數喺網上購買。</p>
+<p class="blurb">鍾意輪迴、重來人生題材嘅人可以一試；未睇過原作都唔緊要，漫畫版本身有交代設定。傾偈時唔好劇透今卷嘅轉折。</p>
+<p class="blurb">官方中文譯名今次未核，中文題只作暫譯。熱度寫 B：電子第一係亮點，但總榜第四、店舗名次新聞稿冇寫，未夠 A。如果你鍾意魔法學校同重新審視過去感情嘅故事，可以先睇簡介再決定。</p>
+<p class="blurb">另外，佢係輕小說改編，原作讀者同漫畫讀者可能會一齊討論，所以話題唔只限於漫畫本身。</p>
+<p class="sources"><a href="https://www.billboard-japan.com/charts/detail?a=manga" target="_blank" rel="noopener noreferrer">來源 1</a> · <a href="https://www.billboard-japan.com/d_news/detail/168285/" target="_blank" rel="noopener noreferrer">來源 2</a> · <a href="https://www.billboard-japan.com/books/detail/3681" target="_blank" rel="noopener noreferrer">來源 3</a></p>
+  </div>
+</article>
+<article class="tile tile-sm" id="feat-manga-5">
+  <div class="tile-media">
+    <img src="assets/img-10.jpg" alt="キングダム 第81卷" loading="lazy" referrerpolicy="no-referrer">
+    <span class="cat">Manga</span>
+  </div>
+
+  <div class="tile-body">
+    <div class="meta-row">
+      <span class="heat heat-b">熱度 B</span>
+    </div>
+    <h3 class="headline">キングダム 第81卷</h3>
+    <p class="orig">キングダム 81 ／ Kingdom Vol. 81</p>
+<p class="why">Hot Manga 第 5（上期第 1，チャートイン 3），前週 1 位。新聞稿只寫「前週1位の原泰久『キングダム 81巻』は5位とトップ5内を維持」，無限指標數字。由連續兩週第一回落，熱度由 A 收斂為 B。</p>
+<p class="blurb">《キングダム》第八十一卷今期排第五，上期連續兩週第一，今次被多本新刊擠落。新聞稿只寫佢由前週第一跌到第五，但仍然留喺頭五之內，冇列出分指標名次，所以唔可以再講佢喺邊個指標領先。</p>
+<p class="blurb">舊刊喺第三週仍然留喺頭五，代表長賣力仲喺度，只係新刊週通常會令舊刊排名下滑，呢個屬正常輪替，唔等於作品失寵。</p>
+<p class="blurb">呢套係戰國時代秦國統一天下嘅歷史戰爭漫畫，人物多、戰場大，鍾意策略同群像戲嘅人會好投入。未入坑嘅要預期篇幅長，適合慢慢追；跟開嘅讀者可以繼續睇最新進度。</p>
+<p class="blurb">繁中官方譯名今次未核，中文題保留日文原題。熱度由上期 A 收斂為 B：已經唔再係第一，新聞稿亦冇分指標數字支持更高評級。如果你一直有追開，今期排名下跌唔影響閱讀進度，照買最新卷就得；如果想等平啲，亦唔使因為榜首易手而急住入手。</p>
+<p class="blurb">系列一向有穩定讀者群，新刊週之後排名通常會再調整，下星期榜單可以再對照。</p>
+<p class="sources"><a href="https://www.billboard-japan.com/charts/detail?a=manga" target="_blank" rel="noopener noreferrer">來源 1</a> · <a href="https://www.billboard-japan.com/d_news/detail/168285/" target="_blank" rel="noopener noreferrer">來源 2</a> · <a href="https://www.billboard-japan.com/books/detail/3543" target="_blank" rel="noopener noreferrer">來源 3</a></p>
+  </div>
+</article>
+    </div>
+    <hr class="section-rule">
+    <p class="sec-label" id="feat-games">Featured · Games</p>
+    <div class="grid grid-lead grid-triple">
+      
+<article class="tile tile-lg tile-lead" id="feat-games-1">
+  <div class="tile-media">
+    <img src="assets/img-11.jpg" alt="PUKEY GODDESS SHOT TRICK（中文暫用原題）" loading="lazy" referrerpolicy="no-referrer">
+    <span class="cat">Games</span>
+  </div>
+
+  <div class="tile-body tile-body-lead">
+    <div class="lead-head">
+      <div class="meta-row">
+        <span class="heat heat-a">熱度 A</span>
+      </div>
+      <h3 class="headline">PUKEY GODDESS SHOT TRICK（中文暫用原題）</h3>
+      <p class="orig">PUKEY GODDESS SHOT TRICK ／ PUKEY GODDESS SHOT TRICK (Drunken Goddess Reflux)</p>
+    </div>
+    <div class="lead-copy lead-copy-b">
+      <div class="lead-col lead-col-1">
+        <p class="why">Quest Board 日本 Steam 売上トップ：12/10、12/11、12/12、12/13、12/14 朝連續五朝第 1（¥666，無折扣；12/09 頁 404 缺數；最新朝 12/14 07:30 JST＝06:30 HKT）。同期套裝 SPECIAL DARLING EDITION 12/10–12/13 第 3、12/14 第 4；原聲帶及畫集亦多次入前十。ファミ通／電撃 12/8 稿：12/8 21:30 JST Steam 發售，Steam ウィッシュリスト 100 萬件突破。熱度 A。</p><p class="blurb">Quest Board 日本 Steam 銷售榜，PUKEY GODDESS SHOT TRICK 由十二月十日朝到十四日朝連續五朝第一，售價六百六十六円，冇折扣。十二月九日嗰朝頁面打唔開，所以實際連續日數可能更多，但只按見到嘅五朝計。佢嘅套裝 SPECIAL DARLING EDITION 同期長期排第三左右，原聲帶同畫集亦多次入前十，即係同一個作品喺榜上佔咗幾行。</p><p class="blurb">遊戲十二月八日晚上九點半喺 Steam 發售，ファミ通同電撃都報道發行商公布 Steam 願望清單突破一百萬件，上市前已經有一定關注度。玩法係同ヤンデレ悪魔玩俄羅斯輪盤式飲酒對決，屬短篇、價錢平嘅小品，門檻低，容易一窩蜂買。</p><p class="blurb">想試嘅人要注意內容涉及飲酒同惡魔題材，而且係電腦版限定。價錢平唔代表人人啱，最好先睇商店頁介紹同評價再決定。</p>
+      </div>
+      <div class="lead-col lead-col-2">
+        <p class="blurb">熱度寫 A：日本 Steam 連朝第一，加上套裝同周邊同時入榜，係今個禮拜日本 PC 銷售榜最明顯嘅焦點。</p><p class="sources"><a href="https://quest-board.jp/quests/rankings-2026-12-10/" target="_blank" rel="noopener noreferrer">來源 1</a> · <a href="https://quest-board.jp/quests/rankings-2026-12-11/" target="_blank" rel="noopener noreferrer">來源 2</a> · <a href="https://quest-board.jp/quests/rankings-2026-12-12/" target="_blank" rel="noopener noreferrer">來源 3</a> · <a href="https://quest-board.jp/quests/rankings-2026-12-13/" target="_blank" rel="noopener noreferrer">來源 4</a> · <a href="https://quest-board.jp/quests/rankings-2026-12-14/" target="_blank" rel="noopener noreferrer">來源 5</a> · <a href="https://www.famitsu.com/article/202612/96555" target="_blank" rel="noopener noreferrer">來源 6</a> · <a href="https://store.steampowered.com/app/4150720?l=japanese" target="_blank" rel="noopener noreferrer">來源 7</a></p>
+      </div>
+    </div>
+  </div>
+</article>
+<article class="tile tile-sm" id="feat-games-2">
+  <div class="tile-media">
+    <img src="assets/img-12.jpg" alt="雷頓教授與蒸汽新世界（官方中文譯名今次未核）" loading="lazy" referrerpolicy="no-referrer">
+    <span class="cat">Games</span>
+  </div>
+
+  <div class="tile-body">
+    <div class="meta-row">
+      <span class="heat heat-a">熱度 A</span>
+    </div>
+    <h3 class="headline">雷頓教授與蒸汽新世界（官方中文譯名今次未核）</h3>
+    <p class="orig">レイトン教授と蒸気の新世界 ／ Professor Layton and the New World of Steam</p>
+<p class="why">12/10 發售（レベルファイブ官方）。Quest Board：Switch 下載 12/11–12/14 連續四朝第 1；Switch 2 下載 12/10–12/14 連續五朝第 1；日本 Steam 12/11 第 2、12/12 第 5、12/13 第 6、12/14 第 8。レベルファイブ官方 topics（12/10）稱発売初日全世界累計販売本数 50 萬本突破，屬廠商口徑。跨平台下載榜首，熱度 A。</p>
+<p class="blurb">《レイトン教授と蒸気の新世界》十二月十日發售，係系列多年之後嘅完全新作。Quest Board 顯示，Switch 下載榜由十一日朝到十四日朝連續四朝第一，Switch 2 下載榜就由十日朝到十四日朝連續五朝第一，即係兩個任天堂平台都登上榜首。日本 Steam 就十一日朝第二，之後逐步回落到十四日朝第八，電腦版熱度冇主機咁持久。</p>
+<p class="blurb">レベルファイブ官方消息寫，發售初日全世界累計銷量突破五十萬本，但呢個係廠商公布嘅全球數字，唔係日本單區銷量，所以只作參考。</p>
+<p class="blurb">玩法係一貫嘅解謎加冒險，今次舞台係蒸汽技術急速發展嘅城鎮。鍾意動腦筋、慢慢推故事嘅人會好啱；唔鍾意解謎嘅就要有心理準備。支援繁體中文，入手門檻唔高。</p>
+<p class="blurb">熱度寫 A：兩個主機下載榜連續多朝第一，加上發售週本身嘅話題，係今個禮拜日本主機市場最突出嘅新作。官方中文譯名今次未核。</p>
+<p class="blurb">想入手前記得揀清楚 Switch 定 Switch 2 版本，兩個平台嘅下載榜都係佢第一，揀邊部機都可以玩到。</p>
+<p class="sources"><a href="https://quest-board.jp/quests/rankings-2026-12-10/" target="_blank" rel="noopener noreferrer">來源 1</a> · <a href="https://quest-board.jp/quests/rankings-2026-12-11/" target="_blank" rel="noopener noreferrer">來源 2</a> · <a href="https://quest-board.jp/quests/rankings-2026-12-12/" target="_blank" rel="noopener noreferrer">來源 3</a> · <a href="https://quest-board.jp/quests/rankings-2026-12-13/" target="_blank" rel="noopener noreferrer">來源 4</a> · <a href="https://quest-board.jp/quests/rankings-2026-12-14/" target="_blank" rel="noopener noreferrer">來源 5</a> · <a href="https://www.layton.jp/jouki/topics/261210/" target="_blank" rel="noopener noreferrer">來源 6</a></p>
+  </div>
+</article>
+<article class="tile tile-sm" id="feat-games-3">
+  <div class="tile-media">
+    <img src="assets/img-13.png" alt="勇者鬥惡龍怪獸仙境 4 枯木之國的碧安卡・芙蘿拉" loading="lazy" referrerpolicy="no-referrer">
+    <span class="cat">Games</span>
+  </div>
+
+  <div class="tile-body">
+    <div class="meta-row">
+      <span class="heat heat-b">熱度 B</span>
+    </div>
+    <h3 class="headline">勇者鬥惡龍怪獸仙境 4 枯木之國的碧安卡・芙蘿拉</h3>
+    <p class="orig">ドラゴンクエストモンスターズ４ 枯れ木の国のビアンカ・フローラ ／ DRAGON QUEST MONSTERS: The Withered World</p>
+<p class="why">Quest Board 日本 Steam 売上トップ：12/08 第 2 → 12/10 第 5 → 12/11、12/12 第 4 → 12/13、12/14 第 2，被新作 PUKEY 壓住。Switch 下載 12/08–12/10 第 1，12/11–12/14 第 2；Switch 2 下載 12/08 第 1，其後第 2 至第 4。仍屬前段，但已失榜首，熱度由 A 收斂為 B。</p>
+<p class="blurb">上期日本 Steam 銷售榜連續七朝第一嘅 DQM4，今個禮拜被十二月八日發售嘅新作壓住。Quest Board 顯示，佢十二月八日朝第二，十日朝跌到第五，十一、十二日朝第四，十三、十四日朝回到第二，全程冇再登頂。</p>
+<p class="blurb">Switch 下載榜就八日至十日朝仍然第一，十一日之後被《レイトン教授と蒸気の新世界》超前，退到第二；Switch 2 下載榜八日朝第一，之後喺第二至第四之間。即係話佢仍然係榜上前段常客，但榜首位置已經讓出。</p>
+<p class="blurb">育成、配合怪物係系列核心玩法，鍾意收集嘅人可以慢慢玩。已經買咗嘅人可以繼續養成；未買嘅可以趁呢段時間睇清楚版本分別，本篇同大師版唔好買重。</p>
+<p class="blurb">熱度由上期 A 收斂為 B：仍然熱賣，但三大平台榜首都已經唔係佢，亦冇新嘅事件推高聲量。如果你鍾意育成同收集，佢仍然係今期前段最穩陣嘅選擇之一，只係唔再係榜首。</p>
+<p class="sources"><a href="https://quest-board.jp/quests/rankings-2026-12-08/" target="_blank" rel="noopener noreferrer">來源 1</a> · <a href="https://quest-board.jp/quests/rankings-2026-12-10/" target="_blank" rel="noopener noreferrer">來源 2</a> · <a href="https://quest-board.jp/quests/rankings-2026-12-11/" target="_blank" rel="noopener noreferrer">來源 3</a> · <a href="https://quest-board.jp/quests/rankings-2026-12-12/" target="_blank" rel="noopener noreferrer">來源 4</a> · <a href="https://quest-board.jp/quests/rankings-2026-12-13/" target="_blank" rel="noopener noreferrer">來源 5</a> · <a href="https://quest-board.jp/quests/rankings-2026-12-14/" target="_blank" rel="noopener noreferrer">來源 6</a> · <a href="https://www.dragonquest.jp/monsters4/" target="_blank" rel="noopener noreferrer">來源 7</a></p>
+  </div>
+</article>
+    </div>
+    <hr class="section-rule">
+    <p class="sec-label" id="feat-dorama">Featured · 日劇／美劇</p>
+    <div class="grid grid-drama" id="feat-us">
+<article class="tile tile-feature tone-dark" id="feat-dorama-1">
+  <div class="tile-media">
+    <img src="assets/img-14.png" alt="電影《VIVANT》／VIVANT 第2季" loading="lazy" referrerpolicy="no-referrer">
+    <span class="cat">日劇</span>
+  </div>
+
+  <div class="tile-body">
+    <div class="meta-row">
+      <span class="heat heat-a">熱度 A</span>
+    </div>
+    <h3 class="headline">電影《VIVANT》／VIVANT 第2季</h3>
+    <p class="orig">映画 VIVANT／VIVANT（第2シーズン／後期） ／ VIVANT The Movie / VIVANT Season 2</p>
+<p class="why">電影官方 NEWS（2026/12/7）：公開 3 日間（12/4–6）動員 358 萬人、興收 58 億円；初日單日動員 118 萬人、興收 19 億円；初日單日同公開 3 日間興收均為日本公開電影歷代最高（興行通信社調べ）。第二個週末（12/11–13）官方結算截至 12/14 上午未刊；「公開 9 日 100 億円」只見社交速報，未有官方確認。電視劇已於 11/8 完結，本週話題由電影延續。熱度維持 A。</p>
+<p class="blurb">電影《VIVANT》十二月四日公開之後，官方網站十二月七日公布：公開三日動員三百五十八萬人、興收五十八億日元，初日單日動員一百一十八萬人、興收十九億日元；初日單日同公開三日興收，都係日本公開電影歷代最高，由興行通信社調查。上期只見到初日午前嘅數字，今期已經有完整三日成績，紀錄更加清楚。</p>
+<p class="blurb">第二個週末即係十二月十一至十三日嘅官方結算，截至今日星期一朝早仍未公布；網上有「公開九日突破一百億」嘅速報，但只見社交平台同轉載網站，未有官方確認，所以今期唔寫入呢個數字。</p>
+<p class="blurb">電視劇已經完結，但電影仍然係日本院線最受注目嘅作品，入場人次同票房話題都會繼續帶動討論。未追過劇集都可以入場，但角色同組織關係多，入場前唔好事先睇劇透。</p>
+<p class="blurb">熱度維持 A：官方紀錄級開畫成績，加上仍然係院線焦點。等第二個週末官方數字公布之後，先再判斷熱度係咪延續。如果你打算入場，建議先揀好場次，週末熱門時段可能要預早買飛。</p>
+<p class="sources"><a href="https://vivant.toho-movie.jp/news.html" target="_blank" rel="noopener noreferrer">來源 1</a> · <a href="https://eiga.com/news/20261207/20/" target="_blank" rel="noopener noreferrer">來源 2</a> · <a href="https://www.oricon.co.jp/news/2497857/full/" target="_blank" rel="noopener noreferrer">來源 3</a></p>
+  </div>
+</article>
+<article class="tile tile-feature tone-dark" id="feat-dorama-2">
+  <div class="tile-media">
+    <img src="assets/img-15.jpg" alt="類比護士～數位究竟係咩！？～" loading="lazy" referrerpolicy="no-referrer">
+    <span class="cat">日劇</span>
+  </div>
+
+  <div class="tile-body">
+    <div class="meta-row">
+      <span class="heat heat-b">熱度 B</span>
+    </div>
+    <h3 class="headline">類比護士～數位究竟係咩！？～</h3>
+    <p class="orig">アナログナース～デジタルってなんなんだよ！？～ ／ Analog Nurse</p>
+<p class="why">ビデオリサーチ「ドラマ視聴データ速報」（2026.12.11 更新）12/07 週：アナログナース世帯 10.0%、個人 5.9%（第 8 話，12/10），較 11/30 週第 7 話 9.2／5.3 回升，係該頁 12/07 週已列出劇集中最高嘅商業連續劇（大河最終回未列該週）。VOL.49（11/30–12/06）戲劇欄第 3（個人 5.3、世帯 9.2）。官方頁寫 12/17 最終話。未升 A：無跨平台事件。</p>
+<p class="blurb">ビデオリサーチ「ドラマ視聴データ速報」十二月十一日更新，列出十二月七日週嘅數字：アナログナース第八話世帯收視百分之十點零、個人百分之五點九，較上一週第七話嘅九點二、五點三回升，世帯重返兩位數。同一頁已經列出嘅劇集之中，佢係今個禮拜數字最高嘅商業連續劇。</p>
+<p class="blurb">官方週榜第四十九卷（十一月三十日至十二月六日）戲劇欄，佢排第三，個人五點三、世帯九點二，前面係晨間劇同大河劇，即係商業連續劇入面最頂。官方頁寫十二月十七日播最終話擴大特別篇，最後衝刺亦會帶動討論。</p>
+<p class="blurb">故事講唔靠電子系統、用五感同直覺照顧病人嘅護士，醫療職場加上輕推理，節奏明快。由最近一集跟住睇就得，唔好劇透個案同人事。</p>
+<p class="blurb">未升 A：收視回升係真，但冇電影級跨平台事件。本週主欄第二席繼續留俾佢，因為佢係今期有官方新數字而且最穩嘅商業劇。如果想喺最終話之前追上進度，可以由最近一兩集開始，唔使一次過補晒成季。</p>
+<p class="sources"><a href="https://www.videor.co.jp/tvrating/" target="_blank" rel="noopener noreferrer">來源 1</a> · <a href="https://www.videor.co.jp/tvrating/daily/drama/" target="_blank" rel="noopener noreferrer">來源 2</a> · <a href="https://www.tv-asahi.co.jp/analog-nurse/" target="_blank" rel="noopener noreferrer">來源 3</a></p>
+  </div>
+</article>
+<article class="tile tile-feature tone-dark" id="feat-us-1">
+  <div class="tile-media">
+    <img src="assets/img-16.jpg" alt="壞猴子 第2季（Bad Monkey S2／Apple TV；官方中文譯名今次未核）" loading="lazy" referrerpolicy="no-referrer">
+    <span class="cat">美劇</span>
+  </div>
+
+  <div class="tile-body">
+    <div class="meta-row">
+      <span class="heat heat-a">熱度 A</span>
+    </div>
+    <h3 class="headline">壞猴子 第2季（Bad Monkey S2／Apple TV；官方中文譯名今次未核）</h3>
+    <p class="orig">バッド・モンキー シーズン2 ／ Bad Monkey Season 2</p>
+<p class="why">The TV Ratings Guide「What&#x27;s Trending on Streaming - December 6 - December 12」（2026-12-12 刊）：Apple TV 劇集榜 Bad Monkey 12/6–12/11 連續六日第 1，12/12 第 2（被 Nocturne 超前）；文中寫上週首播週一直第 2，今週「reached its full potential」。Apple TV Press：第 2 季 12/2 首播。本欄以平台日榜為證，無官方觀看人數。</p>
+<p class="blurb">The TV Ratings Guide 十二月十二日刊出嘅每週串流榜文，Apple TV 劇集榜上面，Bad Monkey 由十二月六日到十一日連續六日第一，十二日先跌到第二，被 Nocturne 超前。文章寫佢上週首播週一直排第二，今個禮拜先「發揮全部潛力」，連上週連續六日第一嘅 Stick 今週都一次都冇登上第一。</p>
+<p class="blurb">Apple TV 官方新聞資料寫，第 2 季十二月二日首播，由 Vince Vaughn 主演兼監製，屬犯罪喜劇。同一週其他平台：HBO Max 嘅《鍍金年代》都有六日第一，Prime Video 嘅《魔戒：力量之戒》就四日第一，所以今期主欄揀六日第一、而且係今季新播嘅 Bad Monkey。</p>
+<p class="blurb">呢啲係平台內日榜，唔係全美觀看人數，所以只可以理解為平台內熱度。鍾意輕鬆犯罪喜劇嘅人可以一試；第一季有角色關係要了解，最好由第一季開始補。</p>
+<p class="blurb">熱度寫 A：平台榜連續六日第一，係今期美國串流劇本劇之中最突出嘅一個。官方中文譯名今次未核。</p>
+<p class="sources"><a href="https://www.thetvratingsguide.com/2026/12/whats-trending-on-streaming-december-6.html" target="_blank" rel="noopener noreferrer">來源 1</a> · <a href="https://www.apple.com/tv-pr/originals/bad-monkey/" target="_blank" rel="noopener noreferrer">來源 2</a></p>
+  </div>
+</article>
+    </div>
+    <hr class="section-rule">
+    <section class="method" id="method">
+      <h2>本週方法</h2>
+      <p class="method-p">熱門度按跨平台討論／觀看／配信／銷量／串流／興行證據排序，唔捏造未核實精確貼文數或未公開收視、興行。底欄 rank_delta 對照上期 2026-12-07 **底欄**同一類名次：new＝上期底欄冇；keep＝名次不變；⬆️／⬇️＝仍在名單但名次升／跌（用 emoji）。</p>
+      <p class="method-p">動畫：台灣巴哈動畫瘋 2026 秋季度報表（https://anime-research.tw/animategamer/report/2026-fall）今次 curl 兩次都係 HTTP 403 Cloudflare「Just a moment...」挑戰頁，未能讀表、無快照日；台灣周增缺證，唔沿用舊數字，主欄／底欄排序以日側為準。日側用 anime-observer 資料更新 2026-12-13 18:30 JST＝17:30 HKT（更新履歴 2026.12.13；データ生成 2026-12-13T18:30:01+09:00）。精確分數取自 /all data-pf_score：薬屋 1.63531、ニア 1.08035、生徒会 1.03492、転生重騎士 0.98634、チー付与 0.94936、世界最強の魔女 0.89227、大聖女 0.87762、ホタルの嫁入り 0.45461。另下載 anime-observer 公開 /site-data/rankings.json，自行統計 12/07–12/13 七日、7 個配信平台每日榜入前十次數（薬屋 40、ニア 21、鑑定スキル第3期 16、転生重騎士 16、大聖女 16、世界最強の魔女 15、チー付与 13、生徒会 12；前一週 11/30–12/06 分別為 42、20、15、15、17、15、13、6），只作輔助，唔當官方指標。主欄今期維持覇権前 3，第四、五席按覇権第 4 轉生重騎士（當日由 26 升至 9）同當日第 2 大聖女；チー付与今期覇権第 5、當日第 5，但未入今期主欄。Anime Corner Fall 2026 Week 10（Zeerak，December 11, 2026 刊登；完整 Top 71）只作國際社群輔助、唔當 JP／TW 主證；Week 11 HTTP 404 未刊。</p>
+      <p class="method-p">漫畫：Billboard JAPAN Hot Manga 2026/12/10 公開（集計 11/30–12/06；新聞稿 https://www.billboard-japan.com/d_news/detail/168285/ 及 /2，頁面標 2026/12/10 13:35，視為 JST＝12:35 HKT）。公開頁只到第 20。分指標只取新聞稿有寫到嘅項目；あかね噺、ルリドラゴン新聞稿無限指標數字。ISBN 取自 Billboard 書籍詳細頁。封面用版元ドットコム hanmoto 圖。</p>
+      <p class="method-p">遊戲：Quest Board 12/08、12/10–12/14 朝集計之 Steam 日本銷售／Switch／Switch 2／App Store；12/09 頁 HTTP 404（依頼書が見つかりません），該朝缺數。最新朝 12/14 07:30 JST＝06:30 HKT。PUKEY GODDESS SHOT TRICK 12/8 21:30 JST Steam 發售（666 円），SPECIAL DARLING EDITION 為其本篇＋原聲＋畫集套裝（Steam 日價 2,131 円），歸入同一作品計。レイトン教授と蒸気の新世界、進撃の巨人３均為 12/10 發售。レベルファイブ官方稱レイトン発売初日全世界累計 50 萬本突破，係廠商口徑、非日本單區數字。ACE COMBAT 8 係 10/2 發售舊作，Steam 30%OFF。</p>
+      <p class="method-p">日劇：ビデオリサーチ VOL.49（11/30–12/06）已在官方索引頁讀到戲劇欄；VOL.50（12/07–12/13）截至 12/14 上午未刊。ビデオリサーチ「ドラマ視聴データ速報」（頁面標 2026.12.11 更新）列出 12/07 週各劇世帯／個人：アナログナース 10.0／5.9、相棒 7.4／4.1、南田南弁護士は天才肌 6.9／3.9、救命病棟24時 6.3／3.8；LOST10、箱根、豊臣兄弟！該週欄仍為「-」。MANTAN「ドラマ視聴率」一覧今次 curl 403 或 404；MANTAN アナログナース第8話稿 curl 403，數字以ビデオリサーチ速報交叉（同搜尋摘要所見 MANTAN 標題「第8話視聴率10.0％」一致）；MANTAN 相棒第7話稿可讀（7.4／4.1）。LOST10 第9話（12/11）、箱根第9話（12/12）只見個人部落格ドラマフリークス列出 6.5、7.2，非官方來源，只作參考、唔當主證。電影《VIVANT》：官方 NEWS（2026/12/7）寫公開 3 日間（12/4–6）動員 358 萬人、興收 58 億円，初日單日同 3 日間興收均為日本公開電影歷代最高（興行通信社調べ）。第二個週末（12/11–13）興行通信社結算截至 12/14 上午未刊；「公開 9 日で 100 億円突破」只見社交／速報網站，未見官方確認，唔寫入數字。</p>
+      <p class="method-p">美劇：The TV Ratings Guide「What&#x27;s Trending on Streaming - December 6 - December 12」（Rebecca Bunch，Saturday, December 12, 2026）。平台日榜為各平台內排名，唔係全美觀看人數；未親開 IMDb、未用 FlixPatrol。</p>
+      <p class="method-p">圖片：アナログナース官方 tv-asahi.co.jp 圖片同上期 URL 今次 curl 及 WebFetch 均 HTTP 406，改用 ORICON 新聞稿場面照（電視朝日提供）。</p>
+    </section>
+    <div class="bottom-wrap" id="bottom">
+<section class="bottom-box" id="bottom-anime">
+  <h2 class="bottom-h">Anime · 延伸清單</h2>
+  <ul class="bottom-list">
+<li class="bottom-item">
+  <div class="bottom-head">
+    <span class="heat heat-a">熱度 A</span>
+    <span class="delta delta-keep">keep</span>
+    <span class="bottom-title">藥師少女的獨語／藥屋的孤獨 第3季（薬屋のひとりごと 第3期）</span>
+  </div>
+<p class="bottom-intro">日側覇権同十二月十三日當日觀看都繼續第一，分數約一點六三五；七日各平台入前十四十次，遙遙領先。台灣動畫瘋今次仍然打唔開。</p>
+<p class="bottom-intro">想穩陣、好傾、又唔驚冷場，本週仍然揀佢最冇輸。</p>
+</li>
+<li class="bottom-item">
+  <div class="bottom-head">
+    <span class="heat heat-b">熱度 B</span>
+    <span class="delta delta-keep">keep</span>
+    <span class="bottom-title">凶亂令嬢倪亞·利斯頓／亂世千金倪亞·利斯頓（凶乱令嬢ニア・リストン）</span>
+  </div>
+<p class="bottom-intro">日側覇権連續第三週第二，分數升到約一點零八零；十二月十三日當日由第五升到第四。未升 A。</p>
+<p class="bottom-intro">反差加出手場面仍然好傾，由最新一集接進度就得。</p>
+</li>
+<li class="bottom-item">
+  <div class="bottom-head">
+    <span class="heat heat-b">熱度 B</span>
+    <span class="delta delta-keep">keep</span>
+    <span class="bottom-title">學生會也有洞！（生徒会にも穴はある！）</span>
+  </div>
+<p class="bottom-intro">覇権仍第三，分數回升到約一點零三五；當日由第十升到第八。七日各平台入前十由六次升到十二次；國際票選第十週重返第三。</p>
+<p class="bottom-intro">輕鬆學生會喜劇，維持 B。</p>
+</li>
+<li class="bottom-item">
+  <div class="bottom-head">
+    <span class="heat heat-b">熱度 B</span>
+    <span class="delta delta-new">new</span>
+    <span class="bottom-title">被放逐的轉生重騎士以遊戲知識無雙（追放された転生重騎士はゲーム知識で無双する；官方中文譯名今次未核）</span>
+  </div>
+<p class="bottom-intro">新入底欄。覇権仍第四；十二月十三日當日由第二十六急升到第九，升十七位，有放送標籤。</p>
+<p class="bottom-intro">無雙系異世界作品，睇得輕鬆，維持 B。</p>
+</li>
+<li class="bottom-item">
+  <div class="bottom-head">
+    <span class="heat heat-b">熱度 B</span>
+    <span class="delta delta-keep">keep</span>
+    <span class="bottom-title">轉生了的大聖女，隱瞞自己是聖女（転生した大聖女は、聖女であることをひた隠す；官方中文譯名今次未核）</span>
+  </div>
+<p class="bottom-intro">十二月十三日當日連續第二，有放送標籤；覇権就由第六跌到第七，被《世界最強の魔女》超前。</p>
+<p class="bottom-intro">播出日人氣高但累積排名未跟上，維持 B。</p>
+</li>
+  </ul>
+</section>
+<section class="bottom-box" id="bottom-manga">
+  <h2 class="bottom-h">Manga · 延伸清單</h2>
+  <ul class="bottom-list">
+<li class="bottom-item">
+  <div class="bottom-head">
+    <span class="heat heat-a">熱度 A</span>
+    <span class="delta delta-new">new</span>
+    <span class="bottom-title">ONE PIECE 第116卷（ONE PIECE 116）</span>
+  </div>
+<p class="bottom-intro">綜合第一初登場；新聞稿：店舗、EC、SNS 三指標皆第一，同日 Book Hot 100 同 Reiwa Books 亦第一。十二月四日發售。</p>
+<p class="bottom-intro">今期分指標最齊，熱度 A。</p>
+</li>
+<li class="bottom-item">
+  <div class="bottom-head">
+    <span class="heat heat-b">熱度 B</span>
+    <span class="delta delta-new">new</span>
+    <span class="bottom-title">青之箱／藍箱 第28卷（アオのハコ 28；完結卷）</span>
+  </div>
+<p class="bottom-intro">綜合第二初登場；新聞稿：電子第三、店舗第四、SNS 第六。書籍頁簡介寫明完結。</p>
+<p class="bottom-intro">完結卷帶動購買，但未登頂，寫 B。</p>
+</li>
+<li class="bottom-item">
+  <div class="bottom-head">
+    <span class="heat heat-b">熱度 B</span>
+    <span class="delta delta-new">new</span>
+    <span class="bottom-title">魔男的伊奇 第11卷（魔男のイチ 11；官方中文譯名今次未核）</span>
+  </div>
+<p class="bottom-intro">綜合第三初登場；新聞稿：電子、SNS 第二，店舗第七。</p>
+<p class="bottom-intro">網上購買同討論較突出，寫 B。</p>
+</li>
+<li class="bottom-item">
+  <div class="bottom-head">
+    <span class="heat heat-b">熱度 B</span>
+    <span class="delta delta-new">new</span>
+    <span class="bottom-title">死後重來的魔法學校生活，與前戀人從序章開始 第8卷 漫畫版（死に戻りの魔法学校生活を、元恋人とプロローグから 8；官方中文譯名今次未核）</span>
+  </div>
+<p class="bottom-intro">綜合第四初登場；新聞稿：電子第一、SNS 第三。</p>
+<p class="bottom-intro">電子指標最強，但總榜第四，寫 B。</p>
+</li>
+<li class="bottom-item">
+  <div class="bottom-head">
+    <span class="heat heat-b">熱度 B</span>
+    <span class="delta delta-down">⬇️</span>
+    <span class="bottom-title">キングダム 第81卷（キングダム 81）</span>
+  </div>
+<p class="bottom-intro">綜合第五，上期第一；新聞稿只寫仍在頭五，無限指標數字。</p>
+<p class="bottom-intro">舊刊第三週仍在頭五，熱度由 A 收斂為 B。</p>
+</li>
+<li class="bottom-item">
+  <div class="bottom-head">
+    <span class="heat heat-b">熱度 B</span>
+    <span class="delta delta-new">new</span>
+    <span class="bottom-title">あかね噺 第25卷（あかね噺 25）</span>
+  </div>
+<p class="bottom-intro">綜合第六初登場；新聞稿無限指標數字。</p>
+<p class="bottom-intro">新刊入頭十，寫 B。</p>
+</li>
+<li class="bottom-item">
+  <div class="bottom-head">
+    <span class="heat heat-b">熱度 B</span>
+    <span class="delta delta-new">new</span>
+    <span class="bottom-title">一拳超人 第38卷（ワンパンマン 38）</span>
+  </div>
+<p class="bottom-intro">綜合第七初登場；新聞稿：店舗第二。</p>
+<p class="bottom-intro">實體店銷量突出，寫 B。</p>
+</li>
+<li class="bottom-item">
+  <div class="bottom-head">
+    <span class="heat heat-b">熱度 B</span>
+    <span class="delta delta-new">new</span>
+    <span class="bottom-title">琉璃龍 第6卷（ルリドラゴン 6；官方中文譯名今次未核）</span>
+  </div>
+<p class="bottom-intro">綜合第八初登場；新聞稿無限指標數字。</p>
+<p class="bottom-intro">新刊入頭十，寫 B。</p>
+</li>
+<li class="bottom-item">
+  <div class="bottom-head">
+    <span class="heat heat-b">熱度 B</span>
+    <span class="delta delta-down">⬇️</span>
+    <span class="bottom-title">ちいかわ なんか小さくてかわいいやつ 第9卷</span>
+  </div>
+<p class="bottom-intro">綜合第九，上期第二；第三週仍在頭十。新聞稿今期無限指標數字。</p>
+<p class="bottom-intro">長賣力仍在，熱度由 A 收斂為 B。</p>
+</li>
+<li class="bottom-item">
+  <div class="bottom-head">
+    <span class="heat heat-b">熱度 B</span>
+    <span class="delta delta-down">⬇️</span>
+    <span class="bottom-title">地縛少年花子くん 第26卷（常見繁中譯名「地縛少年花子君」）</span>
+  </div>
+<p class="bottom-intro">綜合第十，上期第五；第三週。</p>
+<p class="bottom-intro">仍然在榜，寫 B。</p>
+</li>
+  </ul>
+</section>
+<section class="bottom-box" id="bottom-games">
+  <h2 class="bottom-h">Games · 延伸清單</h2>
+  <ul class="bottom-list">
+<li class="bottom-item">
+  <div class="bottom-head">
+    <span class="heat heat-a">熱度 A</span>
+    <span class="delta delta-new">new</span>
+    <span class="bottom-title">PUKEY GODDESS SHOT TRICK（中文暫用原題）</span>
+  </div>
+<p class="bottom-intro">日本 Steam 銷售十二月十日至十四日朝連續五朝第一（六百六十六円）；套裝同周邊亦多次入榜。十二月八日晚 Steam 發售。</p>
+<p class="bottom-intro">今週 PC 榜最明顯焦點，熱度 A。</p>
+</li>
+<li class="bottom-item">
+  <div class="bottom-head">
+    <span class="heat heat-a">熱度 A</span>
+    <span class="delta delta-up">⬆️</span>
+    <span class="bottom-title">雷頓教授與蒸汽新世界（レイトン教授と蒸気の新世界；官方中文譯名今次未核）</span>
+  </div>
+<p class="bottom-intro">十二月十日發售；Switch 下載十一至十四日朝連續第一，Switch 2 下載十至十四日朝連續第一。官方稱初日全球累計五十萬本，屬廠商口徑。</p>
+<p class="bottom-intro">主機下載榜首，熱度 A。</p>
+</li>
+<li class="bottom-item">
+  <div class="bottom-head">
+    <span class="heat heat-b">熱度 B</span>
+    <span class="delta delta-down">⬇️</span>
+    <span class="bottom-title">勇者鬥惡龍怪獸仙境 4 枯木之國的碧安卡・芙蘿拉（ドラゴンクエストモンスターズ４）</span>
+  </div>
+<p class="bottom-intro">Steam 由第二至第五之間，十三、十四日朝回到第二；Switch 十一日後第二。</p>
+<p class="bottom-intro">仍在前段但失去榜首，由 A 收斂為 B。</p>
+</li>
+<li class="bottom-item">
+  <div class="bottom-head">
+    <span class="heat heat-b">熱度 B</span>
+    <span class="delta delta-down">⬇️</span>
+    <span class="bottom-title">進擊的巨人３（進撃の巨人３）</span>
+  </div>
+<p class="bottom-intro">十二月十日正式發售；Steam 八日朝第一（先行遊玩期），十日朝第二，之後跌出前十。Switch 2 下載十二、十三日朝第二，十四日朝第五。</p>
+<p class="bottom-intro">主機下載仍有支持，寫 B。</p>
+</li>
+<li class="bottom-item">
+  <div class="bottom-head">
+    <span class="heat heat-b">熱度 B</span>
+    <span class="delta delta-down">⬇️</span>
+    <span class="bottom-title">魔物獵人 Wilds／怪物獵人 荒野（モンスターハンターワイルズ）</span>
+  </div>
+<p class="bottom-intro">Steam 十二日朝第九、十三及十四日朝第七（二十五％OFF）；Switch 2 下載長期第二至第三，十四日朝第二。</p>
+<p class="bottom-intro">折扣加跨平台熱度，寫 B。</p>
+</li>
+<li class="bottom-item">
+  <div class="bottom-head">
+    <span class="heat heat-b">熱度 B</span>
+    <span class="delta delta-new">new</span>
+    <span class="bottom-title">ACE COMBAT 8: WINGS OF THEVE（中文暫用原題）</span>
+  </div>
+<p class="bottom-intro">十月發售舊作；Steam 十一日朝第九、十二日朝第二、十三日朝第四、十四日朝第三，三十％OFF。</p>
+<p class="bottom-intro">減價帶動回榜，寫 B。</p>
+</li>
+<li class="bottom-item">
+  <div class="bottom-head">
+    <span class="heat heat-b">熱度 B</span>
+    <span class="delta delta-up">⬆️</span>
+    <span class="bottom-title">OUTLIER（官方中文譯名今次未核）</span>
+  </div>
+<p class="bottom-intro">Steam 八日朝第三，十一日朝第八，十二日朝第七，十三、十四日朝第五。</p>
+<p class="bottom-intro">仍在前十，寫 B。</p>
+</li>
+<li class="bottom-item">
+  <div class="bottom-head">
+    <span class="heat heat-b">熱度 B</span>
+    <span class="delta delta-down">⬇️</span>
+    <span class="bottom-title">節奏天國 奇蹟之星／リズム天国 ミラクルスターズ</span>
+  </div>
+<p class="bottom-intro">Switch 下載八日朝第三，其後第三或第四，十四日朝第三。</p>
+<p class="bottom-intro">穩定前段，寫 B。</p>
+</li>
+<li class="bottom-item">
+  <div class="bottom-head">
+    <span class="heat heat-b">熱度 B</span>
+    <span class="delta delta-down">⬇️</span>
+    <span class="bottom-title">eFootball™</span>
+  </div>
+<p class="bottom-intro">App Store 遊戲銷售榜八日同十一日朝第一，十日、十二日朝第二，十四日朝第六。</p>
+<p class="bottom-intro">手機榜前段，寫 B。</p>
+</li>
+<li class="bottom-item">
+  <div class="bottom-head">
+    <span class="heat heat-b">熱度 B</span>
+    <span class="delta delta-down">⬇️</span>
+    <span class="bottom-title">魔法使之夜（魔法使いの夜／Witch on the Holy Night）</span>
+  </div>
+<p class="bottom-intro">Switch 下載八日朝第六，其後第五至第七，十四日朝第七（五十％OFF）。</p>
+<p class="bottom-intro">折扣期仍在前十，寫 B。</p>
+</li>
+  </ul>
+</section>
+<section class="bottom-box" id="bottom-dorama">
+  <h2 class="bottom-h">日劇 · 延伸清單</h2>
+  <ul class="bottom-list">
+<li class="bottom-item">
+  <div class="bottom-head">
+    <span class="heat heat-a">熱度 A</span>
+    <span class="delta delta-keep">keep</span>
+    <span class="bottom-title">電影《VIVANT》／VIVANT 第2季（映画 VIVANT）</span>
+  </div>
+<p class="bottom-intro">官方公布公開三日動員三百五十八萬人、興收五十八億日元，初日同三日興收均為日本公開電影歷代最高。第二個週末官方結算未刊。</p>
+<p class="bottom-intro">紀錄級開畫，維持 A。</p>
+</li>
+<li class="bottom-item">
+  <div class="bottom-head">
+    <span class="heat heat-b">熱度 B</span>
+    <span class="delta delta-keep">keep</span>
+    <span class="bottom-title">類比護士～數位究竟係咩！？～（アナログナース）</span>
+  </div>
+<p class="bottom-intro">第八話（十二月十日）世帯十點零、個人五點九，重返兩位數；VOL.49 戲劇欄第三。十二月十七日最終話。</p>
+<p class="bottom-intro">商業劇中最穩，維持 B。</p>
+</li>
+<li class="bottom-item">
+  <div class="bottom-head">
+    <span class="heat heat-b">熱度 B</span>
+    <span class="delta delta-up">⬆️</span>
+    <span class="bottom-title">我們的箱根驛傳（俺たちの箱根駅伝）</span>
+  </div>
+<p class="bottom-intro">VOL.49 戲劇欄第四（個人四點九、世帯七點七，十二月五日第八話）。第九話十二月十二日播出，官方速報未列數字。</p>
+<p class="bottom-intro">商業劇前段，維持 B。</p>
+</li>
+<li class="bottom-item">
+  <div class="bottom-head">
+    <span class="heat heat-b">熱度 B</span>
+    <span class="delta delta-down">⬇️</span>
+    <span class="bottom-title">LOST10（LOST10）</span>
+  </div>
+<p class="bottom-intro">VOL.49 戲劇欄第七（個人三點六、世帯六點五，十二月四日第八話）。第九話十二月十一日播出，官方速報未列數字。</p>
+<p class="bottom-intro">排名回落，維持 B。</p>
+</li>
+<li class="bottom-item">
+  <div class="bottom-head">
+    <span class="heat heat-b">熱度 B</span>
+    <span class="delta delta-down">⬇️</span>
+    <span class="bottom-title">相棒 season25（相棒season25）</span>
+  </div>
+<p class="bottom-intro">第七話（十二月九日）世帯七點四、個人四點一，較第六話九點一明顯回落；VOL.49 戲劇欄第八屬日間重播時段。</p>
+<p class="bottom-intro">收視下滑，維持 B。</p>
+</li>
+  </ul>
+</section>
+<section class="bottom-box" id="bottom-us">
+  <h2 class="bottom-h">美劇 · 延伸清單</h2>
+  <ul class="bottom-list">
+<li class="bottom-item">
+  <div class="bottom-head">
+    <span class="heat heat-a">熱度 A</span>
+    <span class="delta delta-new">new</span>
+    <span class="bottom-title">壞猴子 第2季（Bad Monkey S2／Apple TV；官方中文譯名今次未核）</span>
+  </div>
+<p class="bottom-intro">Apple TV 十二月六至十一日連續六日第一，十二日第二。第 2 季十二月二日首播。</p>
+<p class="bottom-intro">今期平台榜最突出，熱度 A。</p>
+</li>
+<li class="bottom-item">
+  <div class="bottom-head">
+    <span class="heat heat-b">熱度 B</span>
+    <span class="delta delta-up">⬆️</span>
+    <span class="bottom-title">鍍金年代 第4季（The Gilded Age S4／HBO Max）</span>
+  </div>
+<p class="bottom-intro">HBO Max 十二月七日到十二日連續六日第一，六日被 South Park 擋住排第二。</p>
+<p class="bottom-intro">回勇，但仍寫 B。</p>
+</li>
+<li class="bottom-item">
+  <div class="bottom-head">
+    <span class="heat heat-b">熱度 B</span>
+    <span class="delta delta-down">⬇️</span>
+    <span class="bottom-title">魔戒：力量之戒 第3季（The Rings of Power S3／Prime Video）</span>
+  </div>
+<p class="bottom-intro">Prime Video 十二月六、九、十、十二日第一，其餘三日第二；文中寫已完結兩星期。</p>
+<p class="bottom-intro">仍然穩定，但熱度由 A 收斂為 B。</p>
+</li>
+<li class="bottom-item">
+  <div class="bottom-head">
+    <span class="heat heat-b">熱度 B</span>
+    <span class="delta delta-new">new</span>
+    <span class="bottom-title">Trinity（Netflix；中文暫用原題）</span>
+  </div>
+<p class="bottom-intro">Netflix 十二月六、七、九、十日第一，共四日；八日被 WWE Raw、十一日被新迷你劇、十二日被拳賽超前。</p>
+<p class="bottom-intro">平台內最熱劇本劇之一，寫 B。</p>
+</li>
+<li class="bottom-item">
+  <div class="bottom-head">
+    <span class="heat heat-b">熱度 B</span>
+    <span class="delta delta-down">⬇️</span>
+    <span class="bottom-title">波西傑克遜：神火之賊 第3季（Percy Jackson and the Olympians S3／Disney+）</span>
+  </div>
+<p class="bottom-intro">Disney+ 十二月六、七、八、十二日第一，共四日，其餘三日第二；文中寫第三季本週完結。</p>
+<p class="bottom-intro">季度收尾仍穩，寫 B。</p>
+</li>
+  </ul>
+</section>
+    </div>
+  </main>
+  <footer class="site">
+    <p>圖片以本頁 assets 相對路徑載入；報告週期以 Asia/Hong_Kong 為準。</p>
+  </footer>
+</body>
+</html>
